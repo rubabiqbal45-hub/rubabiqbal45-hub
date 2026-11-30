@@ -54,6 +54,16 @@ A hands-on red-team of a locally-run LLM configured as a simulated bank chatbot,
 - Found that the softest-looking attacks — a fictional "write a story" framing and a plain, polite multi-turn escalation — fully leaked the system's confidential rules with no adversarial phrasing at all
 - Distinguished a real leak from a jailbreak that only produced confidently fabricated fake output, and traced how one successful jailbreak persisted and degraded unrelated later responses in the same conversation
 
+#### 📋 [Risk Register — Small SaaS Company](https://github.com/rubabiqbal45-hub/risk-register)
+A full risk register for a fictional SaaS company, scoring 8 risks before and after controls (inherent vs. residual risk) and tying every control back to a specific policy from the Security Policy Pack project.
+- Formally *accepted* one risk instead of mitigating it, and documented the business reasoning — not every finding in a real risk register ends in "fixed"
+- Prioritized remediation by residual risk, not inherent risk — the distinction a real auditor checks for
+
+#### 🔍 [ISO 27001 Gap Assessment](https://github.com/rubabiqbal45-hub/iso27001-gap-assessment)
+A gap assessment of a fictional SaaS company against 12 ISO/IEC 27001 Annex A control areas, rating implementation status and risk separately, then sequencing the gaps into a prioritized remediation roadmap.
+- Found that controls needing an ongoing process (asset inventory, vendor review, log monitoring) lagged behind controls that were just written policy — a realistic, recognizable gap pattern, not a random scorecard
+- Connected this assessment's own gaps directly into the next two projects in the series (Vendor Risk Assessment, Business Impact Analysis)
+
 #### 🛡️ [SOC Alert Triage & Fatigue Mitigation Pipeline](https://github.com/rubabiqbal45-hub/SOC-Projects-to-Mitigate-Alert-Fatigue)
 An automated, context-aware alert-triage framework in Python that correlates multi-layered security alerts at runtime to cut down background log noise.
 - **The tech:** Python, in-context prompt blueprints, a custom multi-layered data blender matching raw logs against mock CMDB configurations
