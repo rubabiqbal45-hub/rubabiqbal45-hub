@@ -64,6 +64,11 @@ A gap assessment of a fictional SaaS company against 12 ISO/IEC 27001 Annex A co
 - Found that controls needing an ongoing process (asset inventory, vendor review, log monitoring) lagged behind controls that were just written policy — a realistic, recognizable gap pattern, not a random scorecard
 - Connected this assessment's own gaps directly into the next two projects in the series (Vendor Risk Assessment, Business Impact Analysis)
 
+#### 🔗 [Vendor Risk Assessment](https://github.com/rubabiqbal45-hub/vendor-risk-assessment)
+A risk assessment of 6 real-world SaaS vendors for a simulated company, scoring each on data exposure, authentication support, certifications, and breach notification commitments.
+- Found that two vendors with nearly identical certifications landed at different real-world risk levels — because risk also depends on how employees actually use the tool, not just the vendor's own controls
+- Tied recommendations directly back to an existing Data Classification Policy rather than inventing new controls from scratch
+
 #### 🛡️ [SOC Alert Triage & Fatigue Mitigation Pipeline](https://github.com/rubabiqbal45-hub/SOC-Projects-to-Mitigate-Alert-Fatigue)
 An automated, context-aware alert-triage framework in Python that correlates multi-layered security alerts at runtime to cut down background log noise.
 - **The tech:** Python, in-context prompt blueprints, a custom multi-layered data blender matching raw logs against mock CMDB configurations
