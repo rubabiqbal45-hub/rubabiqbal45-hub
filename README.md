@@ -91,6 +91,7 @@ Designed and developed a full-scale digital management framework, implementing s
 - **Bachelor of Science in Information Technology (BS IT)** – Government College Women University Faisalabad (GCWUF), Pakistan *(CGPA: 3.29/4.0, H+ Accredited Degree, Verified English Medium of Instruction available)*
 - **Specialized Certifications:**
   - *CS50 Introduction to Cybersecurity* – Harvard University
+  - *Certified SOC Analyst - Fundamentals* - PKCERT (National Cyber Emergency Response Team, Government of Pakistan)
   - *Introduction to Cybersecurity* – Cisco
   - *Networking Basics* – Cisco
   - *Getting Started with Cisco Packet Tracer* – Cisco
@@ -104,7 +105,7 @@ Designed and developed a full-scale digital management framework, implementing s
 
 - **GitHub:** [@rubabiqbal45-hub](https://github.com/rubabiqbal45-hub)
 - **Email:** rubabiqbal45@gmail.com
-- **LinkedIn:** [add your LinkedIn URL here]
+- **LinkedIn:** https://www.linkedin.com/in/ummerubab-iqbal/
 
 ---
 
