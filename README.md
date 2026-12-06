@@ -2,7 +2,7 @@
 
 Information Technology Graduate | SOC Analyst (aspiring) | IT Infrastructure Administration, Systems Monitoring & Detection Engineering
 
-🟢 **Open to work** — SOC Analyst roles (remote/relocation open)
+🟢 **Open to work** — SOC/GRC Analyst roles (remote/relocation open)
 
 ---
 
@@ -54,30 +54,19 @@ A hands-on red-team of a locally-run LLM configured as a simulated bank chatbot,
 - Found that the softest-looking attacks — a fictional "write a story" framing and a plain, polite multi-turn escalation — fully leaked the system's confidential rules with no adversarial phrasing at all
 - Distinguished a real leak from a jailbreak that only produced confidently fabricated fake output, and traced how one successful jailbreak persisted and degraded unrelated later responses in the same conversation
 
-#### 📋 [Risk Register — Small SaaS Company](https://github.com/rubabiqbal45-hub/risk-register)
-A full risk register for a fictional SaaS company, scoring 8 risks before and after controls (inherent vs. residual risk) and tying every control back to a specific policy from the Security Policy Pack project.
-- Formally *accepted* one risk instead of mitigating it, and documented the business reasoning — not every finding in a real risk register ends in "fixed"
-- Prioritized remediation by residual risk, not inherent risk — the distinction a real auditor checks for
+#### 🛡️ [Native ML Alert Triage — Research Framework](https://github.com/rubabiqbal45-hub/deceptive-fp-alert-triage)
+Reference implementation for my MS thesis research: a reproducible, offline, CPU-only pipeline that trains a triage model on a synthetic SOC alert stream (48,000 alerts, 12 weeks) and suppresses alerts under a *statistically bounded* cap on missed attacks, rather than just "flagging the noisy ones."
+- Defined a **deceptive false positive** precisely — a benign alert indistinguishable from a real attack under the same detection rule — and showed the standard "selective classification" safety guarantee is the *wrong* one for alert triage: it can pass its own bound while silently discarding 30% of real attacks. A recall-controlled bound instead suppressed 52% of alerts while keeping 99.35% of attacks caught
+- Ran the full study across 8 random seeds (not just one lucky run): suppression ranged 0–75% and attack recall stayed 95–100%, and I reported that full range rather than only the best-looking seed
+- Modeled the SOC operations impact end-to-end: simulated analyst queue times, staffing needs, and cost, projecting a 45.7% reduction in annual triage cost at this alert volume
+- Stress-tested the model adversarially (attackers imitating benign behavior) and under data drift, and reported where it degrades rather than only where it works
+- Built a real-telemetry validation lab (3-VM range: Windows victim + Wazuh + Atomic Red Team) to bridge the synthetic framework toward real Sysmon/Wazuh captures — explicitly scoped as "does the adapter work," not "does this save money," since a lab capture is far smaller than the synthetic study
 
-#### 🔍 [ISO 27001 Gap Assessment](https://github.com/rubabiqbal45-hub/iso27001-gap-assessment)
-A gap assessment of a fictional SaaS company against 12 ISO/IEC 27001 Annex A control areas, rating implementation status and risk separately, then sequencing the gaps into a prioritized remediation roadmap.
-- Found that controls needing an ongoing process (asset inventory, vendor review, log monitoring) lagged behind controls that were just written policy — a realistic, recognizable gap pattern, not a random scorecard
-- Connected this assessment's own gaps directly into the next two projects in the series (Vendor Risk Assessment, Business Impact Analysis)
-
-#### 🔗 [Vendor Risk Assessment](https://github.com/rubabiqbal45-hub/vendor-risk-assessment)
-A risk assessment of 6 real-world SaaS vendors for a simulated company, scoring each on data exposure, authentication support, certifications, and breach notification commitments.
-- Found that two vendors with nearly identical certifications landed at different real-world risk levels — because risk also depends on how employees actually use the tool, not just the vendor's own controls
-- Tied recommendations directly back to an existing Data Classification Policy rather than inventing new controls from scratch
-
-#### 🛡️ [SOC Alert Triage & Fatigue Mitigation Pipeline](https://github.com/rubabiqbal45-hub/SOC-Projects-to-Mitigate-Alert-Fatigue)
-An automated, context-aware alert-triage framework in Python that correlates multi-layered security alerts at runtime to cut down background log noise.
-- **The tech:** Python, in-context prompt blueprints, a custom multi-layered data blender matching raw logs against mock CMDB configurations
-- **Validation rigor:** covered by an automated `unittest` suite confirming logic validation across critical, medium, and unmapped infrastructure pathways
-
-#### 🛡️ [Native ML Alert Triage & Deceptive False Positive Reduction Framework](https://github.com/rubabiqbal45-hub/deceptive-FP_Benign-alert-)
-- Engineered an offline-capable, CPU-run backend pipeline handling structured system logs and enterprise-scale telemetry
-- Implemented data parsing, feature engineering, and baseline configurations matching enterprise monitoring needs
-- Incorporated temporal splits, queue simulation metrics, and adversarial/drift stress tests into an automated evaluation framework
+#### 🛡️ [SOC Alert Triage: Two Small Projects](https://github.com/rubabiqbal45-hub/soc-projects-to-mitigate-alert-fatigue)
+Two smaller, independent prototypes exploring different angles on the same alert-fatigue problem, built on top of the research framework above.
+- **Unsupervised anomaly scorer (NMF):** scored 48,000 alerts by matrix-factorization reconstruction error instead of labels — honestly weaker than the supervised model above (ROC-AUC 0.92 vs. 0.98) but useful where labeled attacks are scarce
+- **Context-aware triage note generator:** looks up each alert's asset criticality and matching MITRE-mapped playbook, then drafts a triage note — template-based by default, with a local Llama 3.2 (3B) option tried on 5 sample alerts. Reported honestly that the model sometimes added unsupported detail or missed the requested format, which is why priority and first steps are always decided by code, never the model
+- 25 unit tests covering lookup logic, prompt-injection handling on untrusted alert text, and a numpy-vs-plain-Python cross-check of the NMF implementation
 
 #### 📱 Android Hall Booking Application
 Designed and developed a full-scale digital management framework, implementing secure user authentication flows and optimized data storage schemes to handle concurrent transactional requests.
