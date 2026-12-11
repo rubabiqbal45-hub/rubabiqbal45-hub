@@ -1,6 +1,6 @@
 # Hi there, I'm Umm e Rubab Muhammad Iqbal 👋
 
-Information Technology Graduate | SOC Analyst (aspiring) | IT Infrastructure Administration, Systems Monitoring & Detection Engineering
+Information Technology Graduate | SOC Detection & GRC Risk Analysis | 13+ Hands-On Security Projects
 
 🟢 **Open to work** — SOC/GRC Analyst roles (remote/relocation open)
 
@@ -14,6 +14,32 @@ Information Technology Graduate | SOC Analyst (aspiring) | IT Infrastructure Adm
 - **Networking & Protocols:** TCP/IP, Routing & Switching, VLANs, Packet Tracer Network Simulation
 - **Languages & Automation:** Python (Scripting & Automation), PowerShell, Bash, Git/Git Bash
 - **Frameworks & Methodologies:** NIST SP 800-61 Incident Handling, ITIL Processes, Retrieval-Augmented Generation (RAG)
+
+---
+
+### 📑 GRC & Compliance Projects
+
+A 6-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context.
+
+#### 📜 [Startup Security Policy Pack](https://github.com/rubabiqbal45-hub/startup-security-policy-pack)
+5 core security policies written for a simulated SaaS startup — acceptable use, password, access control, data classification, and incident reporting — the baseline every other GRC project in this series ties back to.
+
+#### 📊 [Risk Register — Small SaaS Company](https://github.com/rubabiqbal45-hub/risk-register)
+Scored 8 risks across customer data, cloud infrastructure, and endpoints by inherent and residual risk, with every control mapped back to a specific policy clause rather than treated as a standalone fix.
+
+#### ✅ [ISO 27001 Gap Assessment](https://github.com/rubabiqbal45-hub/iso27001-gap-assessment)
+Rated the same company against 12 ISO/IEC 27001 Annex A controls (Implemented / Partially Implemented / Not Implemented), with risk level tracked separately from implementation status, and a remediation roadmap sequenced Immediate → Near-term → Medium-term.
+
+#### 🤝 [Vendor Risk Assessment](https://github.com/rubabiqbal45-hub/vendor-risk-assessment)
+Scored 6 real-world SaaS vendors (GitHub, Google Workspace, Slack, Zoom, Dropbox, Notion) on data exposure, MFA/SSO support, certifications, and breach notification — showing that certification maturity alone doesn't determine vendor risk; usage pattern matters just as much.
+
+#### 🔁 [Business Impact Analysis](https://github.com/rubabiqbal45-hub/business-impact-analysis)
+Set RTO/RPO/MTD targets across 5 critical systems and ranked recovery priority by actual business damage rather than how disruptive a system *feels* day-to-day — GitHub ranked above daily comms tools despite less visible, everyday friction.
+
+#### 🔐 [Access Review Automation](https://github.com/rubabiqbal45-hub/access-review-automation)
+A 3-stage access-governance pipeline (discovery → policy-based review → remediation) flagging access grants that violate least-privilege or offboarding policy. Deliberately rebuilt after comparing the design against a published GRC teaching resource: the system makes **zero decisions on its own** — every revoke or reduction requires a human-typed, justified decision, and unresolved flags are honestly reported as "Pending Review" rather than defaulted.
+- Includes week-over-week baseline comparison (diffs each run's access inventory against the prior week's snapshot to flag new or modified grants)
+- A real bug was caught during testing before publishing: a setup script claimed to simulate 4 widened grants but only 2 were actually detected as changed — traced to 2 rows missing from a hand-written lookup table — fixed and re-verified against a full pipeline re-run
 
 ---
 
@@ -49,7 +75,7 @@ A risk assessment of a fictional small e-commerce company, scored by likelihood 
 - Built a full risk register (8 risks, each rated likelihood × impact) and prioritized a remediation order instead of treating every finding as equally urgent
 - Mapped every recommended control to one of NIST CSF's five functions (Identify, Protect, Detect, Respond, Recover) and explained every technical term in plain language
 
-#### 🤖 [AI Security Assessment](https://github.com/rubabiqbal45-hub/-AI-security-assessment)
+#### 🤖 [AI Security Assessment](https://github.com/rubabiqbal45-hub/ai-security-assessment)
 A hands-on red-team of a locally-run LLM configured as a simulated bank chatbot, tested with 7 distinct prompt injection and jailbreak techniques, documented honestly (including the attacks that failed), and turned into a scored risk assessment with practical controls.
 - Found that the softest-looking attacks — a fictional "write a story" framing and a plain, polite multi-turn escalation — fully leaked the system's confidential rules with no adversarial phrasing at all
 - Distinguished a real leak from a jailbreak that only produced confidently fabricated fake output, and traced how one successful jailbreak persisted and degraded unrelated later responses in the same conversation
