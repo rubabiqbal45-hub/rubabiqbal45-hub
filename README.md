@@ -118,6 +118,7 @@ Designed and developed a full-scale digital management framework, implementing s
 - **Specialized Certifications:**
   - *CS50 Introduction to Cybersecurity* – Harvard University
   - *Certified SOC Analyst - Fundamentals* - PKCERT (National Cyber Emergency Response Team, Government of Pakistan)
+  - *Certified PISF Associate* - PKCERT (National Cyber Emergency Response Team, Government of Pakistan)
   - *Introduction to Cybersecurity* – Cisco
   - *Networking Basics* – Cisco
   - *Getting Started with Cisco Packet Tracer* – Cisco
