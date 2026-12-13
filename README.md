@@ -41,6 +41,23 @@ A 3-stage access-governance pipeline (discovery → policy-based review → reme
 - Includes week-over-week baseline comparison (diffs each run's access inventory against the prior week's snapshot to flag new or modified grants)
 - A real bug was caught during testing before publishing: a setup script claimed to simulate 4 widened grants but only 2 were actually detected as changed — traced to 2 rows missing from a hand-written lookup table — fixed and re-verified against a full pipeline re-run
 
+#### 🧾 [SOC 2 Readiness Assessment](https://github.com/rubabiqbal45-hub/soc2-readiness-assessment)
+Rated the same company Ready / Partially Ready / Not Ready across 11 SOC 2 control areas, with a staged path to an actual Type I and Type II report. This is a readiness assessment, not a CPA audit.
+- Made a deliberate scope call: Security + Availability + Confidentiality in, Processing Integrity and Privacy out, with reasoning for each
+- Result: 2 Ready, 6 Partially Ready, 3 Not Ready, separating controls that exist on paper from controls with evidence an auditor could sample
+- Surfaced gaps the ISO 27001 assessment emphasized less: Availability (no uptime SLA or tested disaster recovery) and ongoing vulnerability/patch management
+
+#### 🧰 [CIS Controls v8 Implementation Assessment](https://github.com/rubabiqbal45-hub/cis-controls-assessment)
+Assessed the same company against 16 CIS Controls, scoped to Implementation Group 1 (basic cyber hygiene), with a prioritized Immediate → Near-term → Medium-term roadmap.
+- Result: 2 Implemented, 6 Partially, 8 Not Implemented, deliberately weaker than the ISO 27001 and SOC 2 results because CIS asks whether a control is technically enforced, not whether a policy exists
+- Traced why Incident Response was the standout: it was the one control in the portfolio actually tested through a live tabletop exercise
+- Identified gaps that recurred across frameworks (logging/alerting appeared in all three assessments) and treated recurrence as a priority signal
+
+#### 🗺️ [Framework Crosswalk](https://github.com/rubabiqbal45-hub/framework-crosswalk)
+The capstone of the GRC series: 11 controls mapped across NIST CSF 2.0, ISO/IEC 27001:2022 Annex A, SOC 2 Common Criteria, and CIS Controls v8 for the same company.
+- Worked example of evidence reuse: one signed quarterly access review satisfies PR.AA-05, A.5.18, CC6, and CIS Safeguard 5.3 at once
+- Explained where the frameworks diverge, not just where they overlap (SOC 2's evidence-over-time focus, CIS's technical prescriptiveness, NIST CSF not being a certifiable standard), using results from the earlier assessments as direct evidence
+
 ---
 
 ### 🔬 Security Projects
