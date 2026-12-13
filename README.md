@@ -1,6 +1,6 @@
 # Hi there, I'm Umm e Rubab Muhammad Iqbal 👋
 
-Information Technology Graduate | SOC Detection & GRC Risk Analysis | 13+ Hands-On Security Projects
+Information Technology Graduate | SOC Detection & GRC Risk Analysis | 16 Hands-On Security Projects
 
 🟢 **Open to work** — SOC/GRC Analyst roles (remote/relocation open)
 
@@ -13,13 +13,13 @@ Information Technology Graduate | SOC Detection & GRC Risk Analysis | 13+ Hands-
 - **Security Tools:** Splunk, Sysmon, Wazuh, VirusTotal API, SIEM Telemetry
 - **Networking & Protocols:** TCP/IP, Routing & Switching, VLANs, Packet Tracer Network Simulation
 - **Languages & Automation:** Python (Scripting & Automation), PowerShell, Bash, Git/Git Bash
-- **Frameworks & Methodologies:** NIST SP 800-61 Incident Handling, ITIL Processes, Retrieval-Augmented Generation (RAG)
+- **Frameworks & Methodologies:** ISO/IEC 27001, SOC 2, CIS Controls v8, NIST CSF 2.0, NIST SP 800-61 Incident Handling, ITIL Processes, Retrieval-Augmented Generation (RAG)
 
 ---
 
 ### 📑 GRC & Compliance Projects
 
-A 6-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context.
+A 9-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context. The series moves from policy and risk work, through three separate framework assessments (ISO 27001, SOC 2, CIS Controls), to a crosswalk that ties them together.
 
 #### 📜 [Startup Security Policy Pack](https://github.com/rubabiqbal45-hub/startup-security-policy-pack)
 5 core security policies written for a simulated SaaS startup — acceptable use, password, access control, data classification, and incident reporting — the baseline every other GRC project in this series ties back to.
