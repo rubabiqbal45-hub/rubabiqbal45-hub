@@ -1,6 +1,6 @@
 # Hi there, I'm Umm e Rubab Muhammad Iqbal 👋
 
-Information Technology Graduate | SOC Detection & GRC Risk Analysis | 16 Hands-On Security Projects
+Information Technology Graduate | SOC Detection & GRC Risk Analysis | 13+ Hands-On Security Projects
 
 🟢 **Open to work** — SOC/GRC Analyst roles (remote/relocation open)
 
@@ -13,13 +13,13 @@ Information Technology Graduate | SOC Detection & GRC Risk Analysis | 16 Hands-O
 - **Security Tools:** Splunk, Sysmon, Wazuh, VirusTotal API, SIEM Telemetry
 - **Networking & Protocols:** TCP/IP, Routing & Switching, VLANs, Packet Tracer Network Simulation
 - **Languages & Automation:** Python (Scripting & Automation), PowerShell, Bash, Git/Git Bash
-- **Frameworks & Methodologies:** ISO/IEC 27001, SOC 2, CIS Controls v8, NIST CSF 2.0, NIST SP 800-61 Incident Handling, ITIL Processes, Retrieval-Augmented Generation (RAG)
+- **Frameworks & Methodologies:** NIST SP 800-61 Incident Handling, ITIL Processes, Retrieval-Augmented Generation (RAG)
 
 ---
 
 ### 📑 GRC & Compliance Projects
 
-A 9-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context. The series moves from policy and risk work, through three separate framework assessments (ISO 27001, SOC 2, CIS Controls), to a crosswalk that ties them together.
+A 9-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context — covering ISO 27001, SOC 2, CIS Controls, and NIST CSF, plus the automation and crosswalk work that ties them together.
 
 #### 📜 [Startup Security Policy Pack](https://github.com/rubabiqbal45-hub/startup-security-policy-pack)
 5 core security policies written for a simulated SaaS startup — acceptable use, password, access control, data classification, and incident reporting — the baseline every other GRC project in this series ties back to.
@@ -41,22 +41,20 @@ A 3-stage access-governance pipeline (discovery → policy-based review → reme
 - Includes week-over-week baseline comparison (diffs each run's access inventory against the prior week's snapshot to flag new or modified grants)
 - A real bug was caught during testing before publishing: a setup script claimed to simulate 4 widened grants but only 2 were actually detected as changed — traced to 2 rows missing from a hand-written lookup table — fixed and re-verified against a full pipeline re-run
 
-#### 🧾 [SOC 2 Readiness Assessment](https://github.com/rubabiqbal45-hub/soc2-readiness-assessment)
-Rated the same company Ready / Partially Ready / Not Ready across 11 SOC 2 control areas, with a staged path to an actual Type I and Type II report. This is a readiness assessment, not a CPA audit.
-- Made a deliberate scope call: Security + Availability + Confidentiality in, Processing Integrity and Privacy out, with reasoning for each
-- Result: 2 Ready, 6 Partially Ready, 3 Not Ready, separating controls that exist on paper from controls with evidence an auditor could sample
-- Surfaced gaps the ISO 27001 assessment emphasized less: Availability (no uptime SLA or tested disaster recovery) and ongoing vulnerability/patch management
+#### ✅ [SOC 2 Readiness Assessment](https://github.com/rubabiqbal45-hub/soc2-readiness-assessment)
+A SOC 2 readiness assessment of the same simulated company, deliberately scoped to Security + Availability + Confidentiality (with reasoning for excluding Processing Integrity and Privacy) rather than assessing all 5 Trust Services Criteria by default.
+- Rated 11 control areas Ready / Partially Ready / Not Ready, and explicitly explains the overlap with the ISO 27001 Gap Assessment's findings — the same underlying gaps (monitoring, change management, vendor risk) show up in both, which is realistic since the frameworks cover substantially the same ground
+- Lays out a staged path from today's gaps to an actual SOC 2 Type I, then Type II, report
 
-#### 🧰 [CIS Controls v8 Implementation Assessment](https://github.com/rubabiqbal45-hub/cis-controls-assessment)
-Assessed the same company against 16 CIS Controls, scoped to Implementation Group 1 (basic cyber hygiene), with a prioritized Immediate → Near-term → Medium-term roadmap.
-- Result: 2 Implemented, 6 Partially, 8 Not Implemented, deliberately weaker than the ISO 27001 and SOC 2 results because CIS asks whether a control is technically enforced, not whether a policy exists
-- Traced why Incident Response was the standout: it was the one control in the portfolio actually tested through a live tabletop exercise
-- Identified gaps that recurred across frameworks (logging/alerting appeared in all three assessments) and treated recurrence as a priority signal
+#### 🛡️ [CIS Controls v8 Implementation Assessment](https://github.com/rubabiqbal45-hub/cis-controls-assessment)
+A CIS Critical Security Controls v8 assessment of the same company, scoped to Implementation Group 1 (basic cyber hygiene appropriate for a 50-person startup) across 16 controls.
+- Rated honestly weaker than the ISO 27001 and SOC 2 results (50% Not Implemented) — and explains why that's a realistic artifact of CIS's more concrete, technical framing ("is antivirus deployed?") rather than a contradiction with the policy-level results elsewhere in this series
+- The one standout result, Incident Response Management, is strong for a specific reason: it's the one control in this portfolio that was actually tested via a live tabletop exercise, not just documented
 
-#### 🗺️ [Framework Crosswalk](https://github.com/rubabiqbal45-hub/framework-crosswalk)
-The capstone of the GRC series: 11 controls mapped across NIST CSF 2.0, ISO/IEC 27001:2022 Annex A, SOC 2 Common Criteria, and CIS Controls v8 for the same company.
-- Worked example of evidence reuse: one signed quarterly access review satisfies PR.AA-05, A.5.18, CC6, and CIS Safeguard 5.3 at once
-- Explained where the frameworks diverge, not just where they overlap (SOC 2's evidence-over-time focus, CIS's technical prescriptiveness, NIST CSF not being a certifiable standard), using results from the earlier assessments as direct evidence
+#### 🔀 [Framework Crosswalk](https://github.com/rubabiqbal45-hub/framework-crosswalk)
+Maps 11 real security controls across four frameworks simultaneously — NIST CSF 2.0, ISO/IEC 27001:2022, SOC 2 Common Criteria, and CIS Controls v8 — for the same company assessed individually elsewhere in this series.
+- Includes a worked example showing one control (quarterly access reviews) satisfying all four frameworks' citations at once, demonstrating real evidence-reuse value, not just an academic mapping exercise
+- Explicitly flags where frameworks *diverge*, not just where they overlap — using the actual differing results from the ISO 27001, SOC 2, and CIS assessments in this series as evidence for why, rather than treating those differences as inconsistencies
 
 ---
 
