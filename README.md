@@ -1,6 +1,6 @@
 # Hi there, I'm Ummerubab Muhammad Iqbal 👋
 
-Information Technology Graduate | AI Security, SOC Detection & GRC Risk Analysis | 15+ Hands-On Security Projects
+Information Technology Graduate | AI Security, SOC Detection & GRC Risk Analysis | 22 Hands-On Security Projects
 
 🟢 **Open to work** — AI Security, SOC Analyst, Detection Engineering & GRC Analyst roles (remote/relocation open)
 
@@ -48,7 +48,6 @@ Reference implementation for my MS thesis research: a reproducible, offline, CPU
 - Modeled the SOC operations impact end-to-end: simulated analyst queue times, staffing needs, and cost, projecting a 45.7% reduction in annual triage cost at this alert volume
 - Stress-tested the model adversarially (attackers imitating benign behavior) and under data drift, and reported where it degrades rather than only where it works
 - Built a real-telemetry validation lab (3-VM range: Windows victim + Wazuh + Atomic Red Team) to bridge the synthetic framework toward real Sysmon/Wazuh captures — explicitly scoped as "does the adapter work," not "does this save money," since a lab capture is far smaller than the synthetic study
-
 ---
 
 ### 🔬 SOC & Detection Engineering Projects
@@ -95,7 +94,7 @@ Two smaller, independent prototypes exploring different angles on the same alert
 
 ### 📑 GRC & Compliance Projects
 
-A 9-project GRC series, all built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup), so each project builds on consistent policy, risk, and infrastructure context — covering ISO 27001, SOC 2, CIS Controls, and NIST CSF, plus the automation and crosswalk work that ties them together.
+10 GRC & compliance projects — a 9-project series built around the same fictional company ("Brightloop," a 50-person B2B SaaS startup) covering ISO 27001, SOC 2, CIS Controls v8, NIST CSF, automation, and a 4-framework crosswalk, plus a standalone NIST CSF risk assessment for a small e-commerce business.
 
 #### 📜 [Startup Security Policy Pack](https://github.com/rubabiqbal45-hub/startup-security-policy-pack)
 5 core security policies written for a simulated SaaS startup — acceptable use, password, access control, data classification, and incident reporting — the baseline every other GRC project in this series ties back to.
@@ -141,7 +140,7 @@ A risk assessment of a fictional small e-commerce company, scored by likelihood 
 
 ### 💼 Leadership & Professional Experience
 
-- **Clothing Warehouse Business | Operations & Leadership Manager**
+- **AGH Studio | Operations & Leadership Manager**
   Directed infrastructure logistics, transaction record management, digital payment frameworks, and operational scaling budgets.
 - **PwC US | Cybersecurity Consulting Job Simulation (Forage)** — *November 2026*
   Completed a job simulation focused on a cybersecurity risk assessment for PwC: determined whether controls were missing from a process, identified the risks associated with those gaps, completed Test of Design and Operating Effectiveness documentation, and created a one-slide summary to present findings.
@@ -165,7 +164,6 @@ A risk assessment of a fictional small e-commerce company, scored by likelihood 
   - *AWS Networking Basics* – Coursera
   - *Professional Security & Technical Specializations* – Coursera
   - *CompTIA Security+* — In Progress
-- **Core Toolkit:** Python, LangChain, Linux, Git Version Control, Threat Infrastructure Modeling, Ollama
 
 ---
 
