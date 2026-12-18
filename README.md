@@ -1,6 +1,6 @@
 # Hi there, I'm Umm e Rubab Muhammad Iqbal 👋
 
-**Information Technology Graduate | AI Security · SOC Detection Engineering · GRC Risk Analysis | 15+ Hands-On Security Projects**
+**Information Technology Graduate | AI Security · SOC Detection Engineering · GRC Risk Analysis | 22+ Hands-On Security Projects**
 
 🟢 **Open to work** — AI Security, SOC Analyst, Detection Engineering & GRC Analyst roles (remote/relocation open)
 
