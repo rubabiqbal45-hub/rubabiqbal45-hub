@@ -33,7 +33,7 @@ A hands-on manual red-team of a locally-run LLM configured as a simulated bank c
 - Found that the softest-looking attacks — a fictional "write a story" framing and a plain, polite multi-turn escalation — fully leaked the system's confidential rules with no adversarial phrasing at all
 - Distinguished a real leak from a jailbreak that only produced confidently fabricated fake output, and traced how one successful jailbreak persisted and degraded unrelated later responses in the same conversation
 
-#### 🧪 [Hugging Face Model Safety Scanner](https://github.com/rubabiqbal45-hub/hf-model-safety-scanner) *(In Progress)*
+#### 🧪 [Hugging Face Model Safety Scanner](https://github.com/rubabiqbal45-hub/hf-model-safety-scanner)
 Static scanner that inspects Hugging Face model files before loading them — detecting unsafe pickle opcodes (`GLOBAL` / `STACK_GLOBAL` / `REDUCE` referencing `os`, `subprocess`, `builtins.eval`, `__import__`), `torch.load` without `weights_only=True`, and `trust_remote_code=True` custom modeling files.
 - Validated against a self-crafted benign-malicious pickle and a known-safe `.safetensors` model; produces per-file verdicts (SAFE / SUSPICIOUS / UNSAFE) with byte offsets and remediation guidance
 
