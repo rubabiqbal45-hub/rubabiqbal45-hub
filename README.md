@@ -2,7 +2,7 @@
 
 **Information Technology Graduate | AI Security · SOC Detection Engineering · GRC Risk Analysis | 22+ Hands-On Security Projects**
 
-🟢 **Open to work** — AI Security, SOC Analyst, Detection Engineering & GRC Analyst roles (remote/relocation open)
+🟢 **Open to work** — AI Security, SOC Analyst, & GRC Analyst roles (remote/relocation open)
 
 ---
 
