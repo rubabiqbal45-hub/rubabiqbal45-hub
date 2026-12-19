@@ -87,7 +87,7 @@ Static scanner that inspects Hugging Face / PyTorch model files **before** loadi
 - Walks pickle opcodes via `pickletools.genops()`, handles both `GLOBAL` (inline args) and `STACK_GLOBAL` (stack-popped args), plus regex checks on `.py` files
 - Machine-readable verdict reports: `results/unsafe_report.json`, `results/safe_report.json`
 
-#### 🧱 [AI Agent Sandbox Escape](https://github.com/rubabiqbal45-hub/ai-agent-sandbox-escape) *(In Progress)*
+#### 🧱 [AI Agent Sandbox Escape](https://github.com/rubabiqbal45-hub/ai-agent-sandbox-escape) 
 Tool-using AI agent (`read_file`, `shell`, `http_get`) in a jailed container, attacked with 10 sandbox-escape techniques (path traversal, symlink escape, command injection, indirect file injection, tool-output injection, exfiltration).
 - Defended with `realpath()` jail, command allowlist + metacharacter rejection, network-off policy, and structured JSONL audit logs recording every tool call with `decision`, `resolved_target`, and `reason`
 
