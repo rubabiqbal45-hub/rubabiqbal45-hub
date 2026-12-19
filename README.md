@@ -1,4 +1,4 @@
-# Hi there, I'm Umm e Rubab Muhammad Iqbal 👋
+# Hi there, I'm Ummerubab Muhammad Iqbal 👋
 
 **Information Technology Graduate | AI Security · SOC Detection Engineering · GRC Risk Analysis | 22+ Hands-On Security Projects**
 
